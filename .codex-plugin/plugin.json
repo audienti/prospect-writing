@@ -1,6 +1,6 @@
 {
   "name": "prospect-writing",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Prepare evidence-grounded outreach drafts for Operator review, without sending.",
   "skills": "./skills/",
   "author": {
